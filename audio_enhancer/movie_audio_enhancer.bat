@@ -1,6 +1,9 @@
 @echo off
 setlocal
 
+REM Author: Onkar Khadangale
+REM Repository: https://github.com/OnkarRuikar/toolbox/tree/main/audio_enhancer
+
 REM Setup
 REM ---------------
 REM 1. Install ffmpeg
@@ -15,6 +18,8 @@ REM 1. Drag and drop one MKV, MP4, MOV, AVI, FLV or other FFmpeg-supported video
 REM 2. Or run the following command
 REM    .\movie_audio_enhancer.bat movie.mkv
 
+REM Script
+REM ----------------
 if "%~1"=="" (
     echo Drag a movie file onto this BAT file.
     echo.
@@ -51,9 +56,11 @@ echo Processing audio: reducing loud peaks, lifting quieter dialogue,
 echo and normalizing overall loudness. Video content is copied without re-encoding.
 echo.
 
-REM acompressor: Think of a compressor as an automatic volume knob. When your audio gets too loud, it quickly turns it down; when it gets quiet again, it turns it back up.
+REM The default command sould work fine but if you wish modify the ffmpeg command parameters then refer the description below.
 
-REM use /high if /abovenormal is slowing down PC
+REM use /high if /abovenormal is slowing down your computer
+
+REM acompressor: Think of a compressor as an automatic volume knob. When your audio gets too loud, it quickly turns it down; when it gets quiet again, it turns it back up.
 
 REM threshold=0.125: The volume trigger point (-18dB). Value range from 0-1.(0-1)Any sound louder than this gets turned down. Anything quieter is left alone.
 
