@@ -13,7 +13,7 @@ The output retains the original filename with `_processed` appended before the e
 ## How to Use
 
 1. Download `movie_audio_enhancer.bat` (Windows) or `movie_audio_enhancer.sh` (Linux based systems).
-2. Read the script and modify parameters as per your need.
+2. Read the script and, if required, modify parameters as per your need.
 3. Install FFmpeg using steps mentioned in the script file.
 4. On Windows drag and drop a movie file onto the script file. On Linux execute the script with the movie file as a parameter.
 5. Wait for audio processing to finish.
