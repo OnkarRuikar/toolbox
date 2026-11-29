@@ -18,10 +18,8 @@
 #    
 # Usage
 # -----------------
-# 1. Drag and drop one or more MKV, MP4, MOV, AVI, FLV or other FFmpeg-supported video file onto this script file.
-# 2. Or run the following
-# ./movie_audio_enhancer.sh movie.mkv
-
+# Execute the script like the following
+# ./movie_audio_enhancer.sh my_movie.mkv
 
 # Script
 # -------------------
