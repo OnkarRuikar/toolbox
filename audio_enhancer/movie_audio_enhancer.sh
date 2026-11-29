@@ -1,5 +1,8 @@
 #!/usr/bin/env bash
 
+# Author: Onkar Khadangale
+# Repository: https://github.com/OnkarRuikar/toolbox/tree/main/audio_enhancer
+
 # Setup: run the following commands
 # ---------------
 # 1. Install FFmpeg
