@@ -1,8 +1,8 @@
-# Movie Audio Enhancer – FFmpeg Batch Script
+# Movie Audio Enhancer – FFmpeg Script
 
 ## What Does It Do?
 
-Movie Audio Enhancer is a drag-and-drop script that improves movie audio by reducing the difference between loud and quiet sounds. In other words, the script does Dynamic Range Compression (DRC). It reduces excessively loud sounds such as gunshots, explosions, and action scenes while amplifying quieter dialogue so conversations are easier to hear. It also increases the overall volume of quiet movies through loudness normalization, while preventing audio peaks from clipping. The original video is copied without re-encoding, making processing considerably faster than re-encoding the entire movie. All audio language tracks are processed independently using the same settings.
+Movie Audio Enhancer does Dynamic Range Compression (DRC). It reduces excessively loud sounds such as gunshots, explosions, and action scenes while amplifying quieter dialogue so conversations are easier to hear. It also increases the overall volume of quiet movies through loudness normalisation, while preventing audio peaks from clipping. The original video track is copied without re-encoding, making processing considerably faster than re-encoding the entire movie. All audio language tracks are processed independently using the same settings.
 
 ## Supported File Formats
 
