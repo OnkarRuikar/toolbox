@@ -10,10 +10,12 @@
 #  chmod +x movie_audio_enhancer.sh
 #
 # 3. Optional. Install ffmpeg-progress-yield for better live stats
-#  python3 -m pip install --user ffmpeg-progress-yield
-#  echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.bashrc
-#  source ~/.bashrc
-#
+#    sudo apt install pipx
+#    pipx ensurepath
+#  Close the terminal and open a new one.
+#    pipx install ffmpeg-progress-yield
+#    pipx ensurepath
+#    
 # Usage
 # -----------------
 # 1. Drag and drop one or more MKV, MP4, MOV, AVI, FLV or other FFmpeg-supported video file onto this script file.
