@@ -3,7 +3,7 @@
 # Author: Onkar Khadangale
 # Repository: https://github.com/OnkarRuikar/toolbox/tree/main/audio_enhancer
 
-# Setup: run the following commands
+# Setup: Linux
 # ---------------
 # 1. Install FFmpeg
 #  sudo apt update
@@ -12,13 +12,26 @@
 # 2. Make this script file executable
 #  chmod +x movie_audio_enhancer.sh
 #
-# 3. Optional. Install ffmpeg-progress-yield for better live stats
+# 3. (Optional) Install ffmpeg-progress-yield for better live stats
 #    sudo apt install pipx
 #    pipx ensurepath
 #  Close the terminal and open a new one.
 #    pipx install ffmpeg-progress-yield
 #    pipx ensurepath
-#    
+#
+#  Setup: macOS
+# ------------------
+# 1. nstall FFmpeg via Homebrew
+#   brew install ffmpeg
+#
+# 2. (Optional) Install ffmpeg-progress-yield for better live stats.
+#   brew install pipx 
+#   pipx ensurepath
+#   pipx install ffmpeg-progress-yield
+#
+# 3. Make the script file executable 
+#    chmod +x movie_audio_enhancer.sh
+#
 # Usage
 # -----------------
 # Execute the script like the following
@@ -26,7 +39,6 @@
 
 # Script
 # -------------------
-
 # Stop on errors in the script itself.
 set -o pipefail
 
