@@ -15,9 +15,9 @@ The output retains the original filename with `_processed` appended before the e
 1. Download `movie_audio_enhancer.bat` or `movie_audio_enhancer.sh`.
 2. Read the script and modify parameters as per your need.
 3. Install FFmpeg using steps mentioned in the script file.
-4. Drag and drop a movie file onto the script file.
+4. On Windows drag and drop a movie file onto the script file. On Linux execute the script with the movie file as a parameter.
 5. Wait for audio processing to finish.
-6. Find the processed movie in the same folder as the BAT file.
+6. Find the processed movie in the same folder as the script file.
 
 The original movie is not modified. The processed file is saved beside the BAT file, not beside the original movie.
 
@@ -28,7 +28,7 @@ The video stream is copied directly without re-encoding. Audio streams are decod
 ## Important Notes
 
 - Ensure sufficient free disk space for the processed output.
-- Audio is re-encoded, so the output audio is not bit-for-bit identical to the original.
+- Audio is re-encoded, so the output audio data is not bit-for-bit identical to the original.
 - All audio language tracks receive the same processing settings.
 - If the output filename already exists, the script stops rather than overwriting it.
 - Processing time depends on movie duration, audio codec, CPU performance and the number of audio streams.
