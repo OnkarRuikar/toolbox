@@ -106,6 +106,8 @@ for INPUT_ARG in "$@"; do
     echo "Video track is copied without re-encoding."
     echo
 
+    # The default command sould work fine but if you wish to modify the ffmpeg command parameters then refer the description below.
+    
     # acompressor: Think of a compressor as an automatic volume knob. When your audio gets too loud, it quickly turns it down; when it gets quiet again, it turns it back up.
 
     # threshold=0.125: The volume trigger point (-18dB). Value range from 0-1.(0-1)Any sound louder than this gets turned down. Anything quieter is left alone.
