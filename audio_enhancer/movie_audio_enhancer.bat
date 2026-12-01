@@ -80,7 +80,7 @@ REM TP=-2: True Peak maximum (-2 dBTP). This acts as a safety ceiling. It ensure
 
 REM LRA=7: Loudness Range target (7 LU). This controls the difference between the quietest and loudest sections of your entire track. A value of 7 keeps the audio fairly consistent and easy to listen to in noisy environments (like a car) without sounding completely flat.
 
-start "" /abovenormal /wait  ffmpeg-progress-yield ffmpeg.exe -threads 0 -filter_threads 0 -hide_banner -i "%INPUT%" ^
+start "" /b /abovenormal /wait  ffmpeg-progress-yield ffmpeg.exe -threads 0 -filter_threads 0 -hide_banner -i "%INPUT%" ^
     -map 0:v? -map 0:a? -map 0:s? ^
     -map_metadata 0 -map_chapters 0 ^
     -c:v copy ^
