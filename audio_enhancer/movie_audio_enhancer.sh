@@ -25,11 +25,11 @@
 #   brew install ffmpeg
 #
 # 2. (Optional) Install ffmpeg-progress-yield for better live stats.
-#   brew install pipx 
+#   brew install pipx
 #   pipx ensurepath
 #   pipx install ffmpeg-progress-yield
 #
-# 3. Make the script file executable 
+# 3. Make the script file executable
 #    chmod +x movie_audio_enhancer.sh
 #
 # Usage
@@ -119,7 +119,7 @@ for INPUT_ARG in "$@"; do
     echo
 
     # The default command sould work fine but if you wish to modify the ffmpeg command parameters then refer the description below.
-    
+
     # acompressor: Think of a compressor as an automatic volume knob. When your audio gets too loud, it quickly turns it down; when it gets quiet again, it turns it back up.
 
     # threshold=0.125: The volume trigger point (-18dB). Value range from 0-1.(0-1)Any sound louder than this gets turned down. Anything quieter is left alone.
@@ -139,6 +139,8 @@ for INPUT_ARG in "$@"; do
     # TP=-2: True Peak maximum (-2 dBTP). This acts as a safety ceiling. It ensures no single audio spike goes above -2 dB, preventing harsh digital distortion (clipping) when the file is converted to formats like MP3 or AAC.
 
     # LRA=7: Loudness Range target (7 LU). This controls the difference between the quietest and loudest sections of your entire track. A value of 7 keeps the audio fairly consistent and easy to listen to in noisy environments (like a car) without sounding completely flat.
+
+    # To improve video quality a bit, use `-vf "eq=contrast=1.3:brightness=0.09" \` instead of `-c:v copy \`. It will slightly enhance contrast and brightness. This will re-encode the video stream.
 
     "${NICE_CMD[@]}" "${FFMPEG_CMD[@]}" \
         -threads 0 \
